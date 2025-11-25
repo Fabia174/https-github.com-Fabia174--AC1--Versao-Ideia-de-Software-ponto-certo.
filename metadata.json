@@ -1,0 +1,7 @@
+{
+  "name": "Ponto Certo",
+  "description": "Seu assistente de transporte público inteligente com rastreamento em tempo real e planejamento de rotas.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
