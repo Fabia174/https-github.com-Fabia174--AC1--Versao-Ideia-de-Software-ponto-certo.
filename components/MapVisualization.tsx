@@ -83,8 +83,8 @@ const MapVisualization: React.FC<MapVisualizationProps> = ({ onVehicleClick, hig
         style={{ left: `${userPos.x}%`, top: `${userPos.y}%` }}
       >
         <div className="relative">
-          <div className="absolute inset-0 bg-blue-500 rounded-full opacity-20 animate-ping"></div>
-          <div className="bg-blue-500 text-white p-1.5 rounded-full shadow-lg border-2 border-white">
+          <div className="absolute inset-0 bg-violet-600 rounded-full opacity-20 animate-ping"></div>
+          <div className="bg-violet-600 text-white p-1.5 rounded-full shadow-lg border-2 border-white">
             <User size={16} fill="currentColor" />
           </div>
         </div>

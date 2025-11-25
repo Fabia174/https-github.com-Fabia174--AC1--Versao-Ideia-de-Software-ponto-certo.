@@ -22,7 +22,7 @@ const App: React.FC = () => {
             <p>Salve linhas e rotas frequentes para acesso rápido.</p>
             <button 
                 onClick={() => setCurrentView(AppView.MAP)}
-                className="mt-6 text-blue-600 font-semibold"
+                className="mt-6 text-violet-600 font-semibold"
             >
                 Voltar ao Mapa
             </button>
@@ -46,7 +46,7 @@ const App: React.FC = () => {
                 {searchQuery ? (
                    <button onClick={() => setSearchQuery('')} className="text-gray-400 hover:text-gray-600 text-sm font-bold">X</button>
                 ) : (
-                   <Search className="text-blue-500" />
+                   <Search className="text-violet-500" />
                 )}
               </div>
             </div>
@@ -62,7 +62,7 @@ const App: React.FC = () => {
             {/* Floating Action Button for Route Planning */}
             <button
                 onClick={() => setCurrentView(AppView.PLANNER)}
-                className="absolute bottom-24 right-4 z-30 bg-blue-600 text-white p-4 rounded-2xl shadow-xl hover:bg-blue-700 transition-transform active:scale-95 md:bottom-8 md:right-8"
+                className="absolute bottom-24 right-4 z-30 bg-violet-600 text-white p-4 rounded-2xl shadow-xl hover:bg-violet-700 transition-transform active:scale-95 md:bottom-8 md:right-8"
             >
                 <div className="flex items-center gap-2">
                     <MapPin size={24} />
@@ -92,21 +92,21 @@ const App: React.FC = () => {
       <nav className="h-20 bg-white border-t border-gray-200 flex items-center justify-around px-2 z-40 md:hidden">
         <button 
             onClick={() => setCurrentView(AppView.MAP)}
-            className={`flex flex-col items-center gap-1 p-2 rounded-lg transition-colors ${currentView === AppView.MAP ? 'text-blue-600' : 'text-gray-400 hover:text-gray-600'}`}
+            className={`flex flex-col items-center gap-1 p-2 rounded-lg transition-colors ${currentView === AppView.MAP ? 'text-violet-600' : 'text-gray-400 hover:text-gray-600'}`}
         >
           <Map size={24} />
           <span className="text-[10px] font-medium">Mapa</span>
         </button>
         <button 
             onClick={() => setCurrentView(AppView.PLANNER)}
-            className={`flex flex-col items-center gap-1 p-2 rounded-lg transition-colors ${currentView === AppView.PLANNER ? 'text-blue-600' : 'text-gray-400 hover:text-gray-600'}`}
+            className={`flex flex-col items-center gap-1 p-2 rounded-lg transition-colors ${currentView === AppView.PLANNER ? 'text-violet-600' : 'text-gray-400 hover:text-gray-600'}`}
         >
           <Search size={24} />
           <span className="text-[10px] font-medium">Buscar</span>
         </button>
         <button 
             onClick={() => setCurrentView(AppView.FAVORITES)}
-            className={`flex flex-col items-center gap-1 p-2 rounded-lg transition-colors ${currentView === AppView.FAVORITES ? 'text-blue-600' : 'text-gray-400 hover:text-gray-600'}`}
+            className={`flex flex-col items-center gap-1 p-2 rounded-lg transition-colors ${currentView === AppView.FAVORITES ? 'text-violet-600' : 'text-gray-400 hover:text-gray-600'}`}
         >
           <Star size={24} />
           <span className="text-[10px] font-medium">Favoritos</span>

@@ -31,11 +31,11 @@ const VehicleDetailSheet: React.FC<Props> = ({ vehicle, onClose, onFavorite }) =
       </div>
 
       <div className="grid grid-cols-2 gap-4 mb-6">
-        <div className="bg-blue-50 p-4 rounded-xl flex items-center gap-3">
-          <Clock className="text-blue-500" size={20} />
+        <div className="bg-violet-50 p-4 rounded-xl flex items-center gap-3">
+          <Clock className="text-violet-600" size={20} />
           <div>
-            <p className="text-xs text-blue-400 uppercase font-bold">Chegada</p>
-            <p className="font-bold text-blue-700">{vehicle.etaNextStop}</p>
+            <p className="text-xs text-violet-400 uppercase font-bold">Chegada</p>
+            <p className="font-bold text-violet-700">{vehicle.etaNextStop}</p>
           </div>
         </div>
         
@@ -56,7 +56,7 @@ const VehicleDetailSheet: React.FC<Props> = ({ vehicle, onClose, onFavorite }) =
           <span className="flex-1">Próxima: Av. Brasil</span>
         </div>
         <div className="flex items-center gap-3 text-sm font-medium text-slate-900">
-          <div className="w-2 h-2 rounded-full bg-blue-500 ring-4 ring-blue-100"></div>
+          <div className="w-2 h-2 rounded-full bg-violet-600 ring-4 ring-violet-200"></div>
           <span className="flex-1">Ponto Atual (Você)</span>
         </div>
         <div className="flex items-center gap-3 text-sm text-slate-600">
